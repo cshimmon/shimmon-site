@@ -366,6 +366,15 @@ img {
   color: var(--muted);
 }
 
+.about-card p a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.about-card p a:hover {
+  text-decoration: underline;
+}
+
 .also {
   display: flex;
   flex-wrap: wrap;
